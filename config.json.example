@@ -1,0 +1,14 @@
+{
+    "gemini_api_key": "xxx",
+    "session_id": "xxx",
+
+    "exam_count": 1,
+    "exam": {
+        "profession": "technik-programista",
+        "qualification": "inf-03"
+    },
+    "urls": {
+        "base": "https://zawodowe.edu.pl",
+        "exam_generator": "https://zawodowe.edu.pl/egzamin/"
+    }
+}
